@@ -47,7 +47,7 @@ export const site = {
     location: "Sassari, Sardegna",
     // Partita IVA: vuota = non mostrata. Aggiungerla qui quando disponibile.
     vatNumber: "",
-    // Anno di avvio dell'attività (mostrato nella scheda studio finché manca il ritratto)
+    // Anno di inizio come sviluppatore web, non di ORMA (mostrato nella bio e, finché manca il ritratto, nella scheda studio)
     since: "2012",
     // TODO: percorso di un ritratto in /public (es. "/images/ritratto.jpg"), oppure null
     portrait: null as string | null,

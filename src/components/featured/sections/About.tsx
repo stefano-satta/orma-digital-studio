@@ -7,7 +7,7 @@ import { ImageReveal, Reveal } from "@/components/common/motion/primitives";
 
 const studioFacts = [
   { label: "Base", value: site.region },
-  { label: "Dal", value: site.owner.since },
+  { label: "Esperienza", value: `Sviluppatore web dal ${site.owner.since}` },
   { label: "Lavoro con", value: "B&B, agriturismi, ville e case vacanza" },
   { label: "Faccio", value: "Design, sviluppo, fotografia" },
 ];
@@ -37,7 +37,7 @@ export function About() {
             </>
           ) : (
             // Scheda studio: resta finché site.owner.portrait è null, poi viene sostituita dal ritratto.
-            <Reveal className="relative isolate flex aspect-[4/5] flex-col justify-between gap-8 overflow-hidden bg-forest p-8 text-paper sm:p-10">
+            <Reveal className="relative isolate flex flex-col justify-between gap-8 overflow-hidden bg-forest p-8 text-paper sm:p-10 xl:aspect-[4/5]">
               {/* Decoro: impronta ORMA fuori scala e cornice interna sottile */}
               <OrmaMark className="pointer-events-none absolute -right-[18%] -bottom-[12%] -z-10 h-[78%] w-auto text-paper/[0.05]" />
               <div aria-hidden="true" className="pointer-events-none absolute inset-3 -z-10 border border-paper/10 sm:inset-4" />
@@ -79,9 +79,9 @@ export function About() {
 
           <Reveal delay={0.1}>
             <div className="mt-10 space-y-5 text-lead text-ink-soft">
-              {/* TODO: completare la bio con il proprio percorso reale */}
               <p>
-                Sono {owner.firstName}, {owner.role.toLowerCase()}.
+                Sono {owner.firstName} e lavoro come sviluppatore web dal {owner.since}. ORMA è il mio nuovo progetto,
+                dedicato alle strutture ricettive in Sardegna.
               </p>
               <p>
                 Ho fondato ORMA per unire le cose che so fare meglio, design, tecnologia e immagine, al servizio di chi fa
