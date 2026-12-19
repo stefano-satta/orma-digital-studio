@@ -5,8 +5,8 @@
  * prima della pubblicazione (cerca "TODO" in questo file).
  */
 
-// Per ora il sito vive su Netlify: quando arriva il dominio, cambiare qui (o impostare NEXT_PUBLIC_SITE_URL).
-const DEFAULT_SITE_URL = "https://orma-digital-studio.netlify.app";
+// Dominio pubblico (senza www): deve coincidere col dominio principale impostato su Netlify. NEXT_PUBLIC_SITE_URL, se presente, ha la precedenza.
+const DEFAULT_SITE_URL = "https://ormadigitalstudio.it";
 
 /**
  * Origine del sito da NEXT_PUBLIC_SITE_URL, senza slash finale.
