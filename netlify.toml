@@ -1,0 +1,8 @@
+# Solo redirect: build e publish restano quelli impostati nel pannello Netlify.
+
+# Il sottodominio Netlify porta al dominio definitivo (deve coincidere con site.url in src/content/site.ts).
+[[redirects]]
+  from = "https://orma-digital-studio.netlify.app/*"
+  to = "https://ormadigitalstudio.it/:splat"
+  status = 301
+  force = true
