@@ -1,15 +1,11 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { getProject, projects } from "@/content/portfolio";
+import { projects, type Project } from "@/content/portfolio";
 import { site } from "@/content/site";
 import { JsonLd } from "@/components/common/JsonLd";
 import { ArrowLink } from "@/components/common/ArrowLink";
 import { ImageReveal, Reveal, WordsReveal } from "@/components/common/motion/primitives";
 import { joinClassNames } from "@/lib/joinClassNames";
-
-type ProjectPageProps = PageProps<"/portfolio/[slug]">;
 
 /** Composizione editoriale della galleria: una regola di layout per ciascuna delle prime quattro foto. */
 const galleryLayouts = [
@@ -19,34 +15,9 @@ const galleryLayouts = [
   { className: "col-span-12 aspect-[16/10] md:col-span-7 md:col-start-6 md:-mt-24", sizes: "(min-width:768px) 50vw, 100vw" },
 ];
 
-export function generateStaticParams() {
-  return projects.map((project) => ({ slug: project.slug }));
-}
-
-export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
-  const { slug } = await params;
-  const project = getProject(slug);
-  if (!project) return {};
-  const projectKind = project.isConcept ? "concept" : "caso studio";
-  const title = `${project.name} — ${projectKind} ${project.category.toLowerCase()}`;
-  return {
-    title,
-    description: project.excerpt,
-    alternates: { canonical: `/portfolio/${project.slug}` },
-    // I concept (strutture immaginarie, foto provvisorie) non vanno in indice: tornano indicizzabili con isConcept: false.
-    ...(project.isConcept ? { robots: { index: false, follow: true } } : {}),
-    openGraph: { title, description: project.excerpt, images: [{ url: project.cover.src, alt: project.cover.alt }] },
-  };
-}
-
-// params atteso fuori da <Suspense>: con generateStaticParams i progetti noti sono statici e uno slug
-// sconosciuto chiama notFound() prima dello streaming, quindi risponde 404 con la pagina app/not-found.tsx.
-export default async function ProjectPage({ params }: ProjectPageProps) {
-  const { slug } = await params;
-  const project = getProject(slug);
-  if (!project) notFound();
-
-  const currentProjectIndex = projects.findIndex((candidate) => candidate.slug === slug);
+/** Template dei casi studio /portfolio/<slug>: tutto il contenuto arriva da content/portfolio.ts. */
+export function ProjectPage({ project }: { project: Project }) {
+  const currentProjectIndex = projects.findIndex((candidate) => candidate.slug === project.slug);
   const nextProject = projects[(currentProjectIndex + 1) % projects.length];
   const { caseStudy } = project;
 

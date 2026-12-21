@@ -27,7 +27,7 @@ npm run build    # build di produzione
 ```
 src/
   app/                 route, metadata, sitemap, robots, icona, immagine OG
-    portfolio/[slug]/  casi studio (generati da content/portfolio.ts)
+    portfolio/<slug>/  casi studio, una cartella per progetto (testi in content/portfolio.ts)
     privacy/
   components/
     common/            Header (menu accessibile), Footer, Logo, ArrowLink, SectionLabel, Year,
@@ -38,7 +38,7 @@ src/
   lib/                 joinClassNames (unione di classi condizionali)
 ```
 
-I contenuti sono separati dai componenti: per aggiungere un progetto reale basta un nuovo elemento in `content/portfolio.ts` con `isConcept: false`.
+I contenuti sono separati dai componenti: per aggiungere un progetto reale servono un nuovo elemento in `content/portfolio.ts` con `isConcept: false` e una cartella `portfolio/<slug>/page.tsx` copiata da un progetto esistente.
 
 ## Evoluzioni previste
 

@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
-    // Solo i casi studio reali: i concept restano online ma in noindex (vedi portfolio/[slug]/page.tsx).
+    // Solo i casi studio reali: i concept restano online ma in noindex (vedi projectSeo.ts).
     ...projects.filter((project) => !project.isConcept).map((project) => ({
       url: `${site.url}/portfolio/${project.slug}`,
       changeFrequency: "yearly" as const,

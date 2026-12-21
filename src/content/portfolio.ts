@@ -23,6 +23,7 @@ export type Project = {
 /**
  * Progetti concept: strutture immaginarie sviluppate con il metodo ORMA.
  * Quando arriveranno i primi clienti reali, aggiungili qui con isConcept: false.
+ * Ogni progetto ha anche una cartella con page.tsx in app/(site)/portfolio/: senza, il link risponde 404.
  */
 export const projects: Project[] = [
   {
@@ -123,4 +124,8 @@ export const projects: Project[] = [
   },
 ];
 
-export const getProject = (slug: string) => projects.find((project) => project.slug === slug);
+export function getProject(slug: string): Project {
+  const project = projects.find((candidate) => candidate.slug === slug);
+  if (!project) throw new Error(`Progetto sconosciuto: ${slug}`);
+  return project;
+}
