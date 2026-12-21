@@ -10,6 +10,8 @@ import { SectionLabel } from "@/components/common/SectionLabel";
 import { ImageReveal, Reveal } from "@/components/common/motion/primitives";
 import { FaqList } from "@/components/featured/sections/Faq";
 import { serviceGraph } from "./serviceSeo";
+import { guides } from "@/content/guides";
+import { GuideLinks } from "@/components/featured/guides/GuideLinks";
 import { ON_QUOTE_LABEL, PRICE_DISCLAIMER } from "@/content/pricing";
 
 /** Dopo quali argomenti (indice) compaiono le due immagini inline. */
@@ -205,6 +207,11 @@ export function ServicePage({ servicePage }: { servicePage: ServicePageContent }
           <FaqList faqs={servicePage.faqs} className="md:col-span-7 md:col-start-6" />
         </div>
       </section>
+
+      <GuideLinks
+        id="guide-servizio-title"
+        guides={guides.filter((guide) => guide.relatedServiceSlugs.includes(servicePage.slug))}
+      />
 
       <RelatedServices currentSlug={servicePage.slug} />
 

@@ -418,7 +418,7 @@ export const servicePages: ServicePageContent[] = [
       },
       {
         question: "Serve la scheda Google Business Profile se ho già un sito?",
-        answer: "Sì. La scheda è ciò che compare su Maps e nei risultati locali, spesso prima del sito. Sito e scheda lavorano insieme e devono raccontare le stesse informazioni.",
+        answer: "Per hotel e B&B che accolgono gli ospiti di persona sì: è ciò che compare su Maps e nei risultati locali, spesso prima del sito, e deve raccontare le stesse informazioni. Le case vacanza invece di norma non possono averla: Google le inserisce tra le attività non idonee. In quel caso contano ancora di più il sito e i portali collegati a Google.",
       },
       {
         question: "È possibile garantire la prima posizione su Google?",

@@ -29,7 +29,7 @@ export const site = {
   descriptor: "Digital & Visual Studio",
   tagline: "Studio creativo indipendente per l'hospitality",
   payoff: "Il segno che resta.",
-  // TODO: dominio definitivo (usato per canonical, sitemap, Open Graph, JSON-LD)
+  // Usato per canonical, sitemap, Open Graph e JSON-LD
   url: resolveSiteUrl(process.env.NEXT_PUBLIC_SITE_URL),
   locale: "it_IT",
   region: "Sardegna, Italia",
@@ -96,6 +96,7 @@ export const nav = [
   { label: "Servizi", href: "/#servizi" },
   { label: "Metodo", href: "/#metodo" },
   { label: "Sardegna", href: "/#sardegna" },
+  { label: "Risorse", href: "/risorse" },
   { label: "FAQ", href: "/#faq" },
 ] as const;
 
