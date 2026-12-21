@@ -52,7 +52,7 @@ export function ContactForm({ form }: { form: ContactFormController }) {
         error={errors.services}
       />
 
-      <FormField label="Raccontami il progetto" className={FULL_WIDTH} {...getFieldMeta("message")}>
+      <FormField label="Descrivi il progetto" className={FULL_WIDTH} {...getFieldMeta("message")}>
         <TextArea {...bindTextField("message")} placeholder="La struttura, cosa vorresti migliorare, eventuali tempi…" required />
       </FormField>
 
@@ -71,7 +71,7 @@ export function ContactForm({ form }: { form: ContactFormController }) {
 
       <div className={joinClassNames("flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between", FULL_WIDTH)}>
         <SubmitButton isLoading={status === "sending"}>Invia la richiesta</SubmitButton>
-        <p className="text-sm text-paper/55">Rispondo personalmente a ogni richiesta.</p>
+        <p className="text-sm text-paper/55">Ogni richiesta riceve una risposta personale.</p>
       </div>
 
       {(status === "error" || status === "unconfigured") && (

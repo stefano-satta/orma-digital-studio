@@ -30,7 +30,7 @@ export const projects: Project[] = [
     isConcept: true,
     name: "Coastal Boutique Stay",
     location: "Costa nord-orientale, Sardegna",
-    category: "Boutique hotel",
+    category: "Hotel",
     services: ["Sito multipagina", "Fotografia", "Video per la hero", "SEO locale"],
     excerpt:
       "Una piccola struttura affacciata sul mare, dove la luce del mattino e i materiali naturali sono il vero lusso. Un racconto lento: poche immagini, grandi, e un percorso che accompagna l'ospite dalla terrazza alla richiesta di disponibilità.",

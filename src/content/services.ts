@@ -67,7 +67,7 @@ export const services: Service[] = [
     claim:
       "Una presenza digitale curata non finisce con la pubblicazione del sito.",
     body: "Ottimizzazione per Google e per la ricerca locale, contenuti che rispondono alle domande reali degli ospiti, attenzione a come gli assistenti basati sull'intelligenza artificiale leggono e citano il tuo sito. E poi manutenzione, aggiornamenti, analisi e un interlocutore a cui scrivere quando serve.",
-    note: "Nessuno può garantire una posizione su Google. Posso garantire un lavoro fatto bene, misurabile e trasparente.",
+    note: "Nessuno può garantire una posizione su Google. ORMA garantisce un lavoro fatto bene, misurabile e trasparente.",
     includes: [
       "SEO e Local SEO",
       "GEO",

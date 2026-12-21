@@ -50,9 +50,9 @@ export const servicePages: ServicePageContent[] = [
     linkLabel: "Siti web per strutture ricettive",
     metaTitle: "Siti web per B&B e hotel in Sardegna",
     metaDescription:
-      "Siti web su misura per B&B, boutique hotel, agriturismi e ville in Sardegna: veloci da smartphone, multilingua, collegati a booking engine e WhatsApp.",
+      "Siti web su misura per B&B, hotel, agriturismi e ville in Sardegna: veloci da smartphone, multilingua, collegati a booking engine e WhatsApp.",
     h1: "Siti web per B&B, hotel e strutture ricettive in Sardegna",
-    lead: "Progetto e sviluppo siti per l'ospitalità indipendente: pensati per lo smartphone, costruiti attorno a come gli ospiti cercano e scelgono, collegati ai canali da cui vuoi ricevere le richieste.",
+    lead: "Progettazione e sviluppo di siti per l'ospitalità indipendente: pensati per lo smartphone, costruiti attorno a come gli ospiti cercano e scelgono, collegati ai canali da cui vuoi ricevere le richieste.",
     statement:
       "Il sito è l'unico posto online in cui la tua struttura si presenta con la propria voce, le proprie immagini e le proprie regole.",
     heroImage: photos.services.digitalPresence.image,
@@ -72,7 +72,7 @@ export const servicePages: ServicePageContent[] = [
       {
         heading: "Come è fatto un sito che riceve richieste",
         paragraphs: [
-          "Parto dallo smartphone, perché è da lì che la maggior parte degli ospiti cerca e chiede disponibilità. Testi leggibili, immagini grandi ma leggere, pagine che si caricano in fretta anche con il segnale debole della spiaggia.",
+          "Si parte dallo smartphone, perché è da lì che la maggior parte degli ospiti cerca e chiede disponibilità. Testi leggibili, immagini grandi ma leggere, pagine che si caricano in fretta anche con il segnale debole della spiaggia.",
           "Poi le informazioni pratiche, che sono quelle che fanno decidere: come arrivare, orari di check-in, parcheggio, animali, distanza dai luoghi vicini. E un contatto sempre a portata di pollice: un modulo di richiesta con pochi campi, WhatsApp, l'email, il telefono.",
         ],
       },
@@ -93,7 +93,7 @@ export const servicePages: ServicePageContent[] = [
       {
         heading: "Collegato agli strumenti che usi già",
         paragraphs: [
-          "Il sito può collegarsi al booking engine o al channel manager che usi, oppure a una soluzione più semplice come un modulo di richiesta disponibilità. Scegliamo insieme l'opzione più adatta al tuo modo di lavorare, senza aggiungere strumenti che non userai.",
+          "Il sito può collegarsi al booking engine o al channel manager che usi, oppure a una soluzione più semplice come un modulo di richiesta disponibilità. Si sceglie insieme l'opzione più adatta al tuo modo di lavorare, senza aggiungere strumenti che non userai.",
         ],
       },
     ],
@@ -113,7 +113,7 @@ export const servicePages: ServicePageContent[] = [
     faqs: [
       {
         question: "Quanto costa un sito per una struttura ricettiva?",
-        answer: "Indicativamente una landing page su misura costa fino a 700 €, mentre un sito multipagina parte da 1.000 €. In entrambi i casi la SEO di base è inclusa. Lingue aggiuntive, integrazione booking e quantità di contenuti fanno variare il preventivo. Prezzi IVA esclusa.",
+        answer: "Indicativamente una landing page su misura costa fino a 700 €, mentre un sito multipagina parte da 900 €. In entrambi i casi la SEO di base è inclusa. Lingue aggiuntive, integrazione booking e quantità di contenuti fanno variare il preventivo. Prezzi IVA esclusa.",
       },
       {
         question: "Serve un sito se sono già su Booking e Airbnb?",
@@ -125,11 +125,11 @@ export const servicePages: ServicePageContent[] = [
       },
       {
         question: "Posso aggiornare i contenuti da solo?",
-        answer: "Sì, se ti serve. All'inizio definiamo quali contenuti vuoi gestire in autonomia, come offerte, foto o testi stagionali, e alla consegna c'è una breve formazione. Per il resto puoi contare su un supporto continuativo o su richiesta.",
+        answer: "Sì, se ti serve. All'inizio si definisce quali contenuti vuoi gestire in autonomia, come offerte, foto o testi stagionali, e alla consegna c'è una breve formazione. Per il resto puoi contare su un supporto continuativo o su richiesta.",
       },
       {
         question: "Quante lingue servono per una struttura in Sardegna?",
-        answer: "L'inglese è quasi sempre necessario. Tedesco e francese dipendono dagli ospiti che ricevi già e da quelli che vorresti attirare: guardiamo insieme le provenienze delle prenotazioni e decidiamo da lì.",
+        answer: "L'inglese è quasi sempre necessario. Tedesco e francese dipendono dagli ospiti che ricevi già e da quelli che vorresti attirare: si guardano insieme le provenienze delle prenotazioni e si decide da lì.",
       },
       {
         question: "Il sito può collegarsi al mio sistema di prenotazione?",
@@ -166,14 +166,14 @@ export const servicePages: ServicePageContent[] = [
         ],
       },
       {
-        heading: "Come preparo uno shooting",
+        heading: "Come si prepara uno shooting",
         paragraphs: [
-          "Prima dello shooting ci sentiamo, meglio se sul posto, per capire cosa rende unica la struttura. Da lì nasce una shot list: gli ambienti, i dettagli e i momenti da fotografare, in ordine di priorità.",
+          "Prima dello shooting c'è una conversazione, meglio se sul posto, per capire cosa rende unica la struttura. Da lì nasce una shot list: gli ambienti, i dettagli e i momenti da fotografare, in ordine di priorità.",
           "Gli orari li decide la luce. Gli esterni rendono al meglio all'alba o nell'ora dorata, gli interni con la luce morbida del giorno. Per questo lo shooting si organizza attorno al sole e alla stagione, non solo al calendario.",
         ],
       },
       {
-        heading: "Cosa fotografo",
+        heading: "Cosa fotografare",
         paragraphs: [
           "Camere e bagni, spazi comuni, esterni, piscina e panorama. La colazione e la cucina, i dettagli dei materiali: pietra, legno, lino, ceramica. Le persone, quando ci sono, come gesti più che come pose: una mano che versa il caffè, qualcuno che legge sulla terrazza.",
           "E se serve, il territorio intorno: la spiaggia vicina, il paese, la vigna. Spesso è proprio il luogo a convincere un ospite a scegliere.",
@@ -182,7 +182,7 @@ export const servicePages: ServicePageContent[] = [
       {
         heading: "Immagini pensate per ogni canale",
         paragraphs: [
-          "Una stessa foto non funziona ovunque. Il sito vuole immagini orizzontali e ampie, i social formati verticali, i portali una copertina che si legga anche in piccolo. Durante lo shooting penso già a dove andrà ogni immagine, così ricevi una selezione pronta per sito, portali, Google Business Profile e social.",
+          "Una stessa foto non funziona ovunque. Il sito vuole immagini orizzontali e ampie, i social formati verticali, i portali una copertina che si legga anche in piccolo. Già durante lo shooting si considera dove andrà ogni immagine, così ricevi una selezione pronta per sito, portali, Google Business Profile e social.",
         ],
       },
     ],
@@ -196,12 +196,12 @@ export const servicePages: ServicePageContent[] = [
       { title: "File per ogni utilizzo", description: "Versioni ottimizzate per il web e file in alta risoluzione, divise per canale." },
     ],
     pricing: [
-      { title: "Shooting fotografico", description: "Il costo dipende da dimensioni della struttura, numero di ambienti, momenti della giornata e trasferta: lo definiamo dopo una prima conversazione o un sopralluogo." },
+      { title: "Shooting fotografico", description: "Il costo dipende da dimensioni della struttura, numero di ambienti, momenti della giornata e trasferta: si definisce dopo una prima conversazione o un sopralluogo." },
     ],
     faqs: [
       {
         question: "Quanto costa uno shooting fotografico per una struttura ricettiva?",
-        answer: "Lo definisco caso per caso, in base al lavoro da fare: dimensioni della struttura, numero di ambienti, momenti della giornata da fotografare, eventuale trasferta. Prima di iniziare ricevi un preventivo dettagliato, con voci chiare.",
+        answer: "Si definisce caso per caso, in base al lavoro da fare: dimensioni della struttura, numero di ambienti, momenti della giornata da fotografare, eventuale trasferta. Prima di iniziare ricevi un preventivo dettagliato, con voci chiare.",
       },
       {
         question: "Qual è il periodo migliore per lo shooting?",
@@ -209,15 +209,15 @@ export const servicePages: ServicePageContent[] = [
       },
       {
         question: "Quanto dura uno shooting?",
-        answer: "Dipende dalle dimensioni della struttura e da cosa c'è da fotografare. Lo definiamo prima, partendo dalla shot list, e organizziamo le ore attorno alla luce del mattino e del tardo pomeriggio.",
+        answer: "Dipende dalle dimensioni della struttura e da cosa c'è da fotografare. Si definisce prima, partendo dalla shot list, e le ore si organizzano attorno alla luce del mattino e del tardo pomeriggio.",
       },
       {
         question: "Devo preparare la struttura?",
-        answer: "Sì: camere in ordine, oggetti personali riposti, fiori o dettagli che fanno parte dell'accoglienza. Prima dello shooting ti indico cosa preparare, ambiente per ambiente.",
+        answer: "Sì: camere in ordine, oggetti personali riposti, fiori o dettagli che fanno parte dell'accoglienza. Prima dello shooting ricevi indicazioni su cosa preparare, ambiente per ambiente.",
       },
       {
         question: "Posso usare le foto su Booking, Airbnb e sui social?",
-        answer: "Sì, le fotografie sono pensate anche per i portali e i social. Gli utilizzi previsti li mettiamo per iscritto nel preventivo, così è tutto chiaro fin dall'inizio.",
+        answer: "Sì, le fotografie sono pensate anche per i portali e i social. Gli utilizzi previsti sono messi per iscritto nel preventivo, così è tutto chiaro fin dall'inizio.",
       },
       {
         question: "Servono modelli o persone nelle foto?",
@@ -265,20 +265,20 @@ export const servicePages: ServicePageContent[] = [
         heading: "Il video per la homepage",
         paragraphs: [
           "È il primo contatto con il sito: un loop breve, senza audio, che parte da solo. Deve essere bello e allo stesso tempo leggero, altrimenti rallenta la pagina e fa più danni che altro.",
-          "Per questo preparo versioni diverse per smartphone e desktop, compresse per il web, con un'immagine di anteprima che compare subito mentre il video si carica. Il sito resta veloce e l'ospite vede qualcosa fin dal primo istante.",
+          "Per questo servono versioni diverse per smartphone e desktop, compresse per il web, con un'immagine di anteprima che compare subito mentre il video si carica. Il sito resta veloce e l'ospite vede qualcosa fin dal primo istante.",
         ],
       },
       {
         heading: "Riprese aeree con il drone",
         paragraphs: [
           "Dall'alto si capisce in un attimo ciò che a parole richiede un paragrafo: quanto dista il mare, com'è la baia, cosa c'è intorno. Una ripresa aerea mette la struttura nel suo paesaggio e dà all'ospite il senso del luogo prima ancora di arrivare.",
-          "Uso il drone con misura: pochi secondi nel video della homepage, qualche passaggio nei reel, inquadrature dall'alto da cui ricavare anche fotografie. Ogni volo si pianifica in anticipo, verificando le regole e le eventuali restrizioni della zona, con attenzione alla privacy di ospiti e vicini.",
+          "Il drone si usa con misura: pochi secondi nel video della homepage, qualche passaggio nei reel, inquadrature dall'alto da cui ricavare anche fotografie. Ogni volo si pianifica in anticipo, verificando le regole e le eventuali restrizioni della zona, con attenzione alla privacy di ospiti e vicini.",
         ],
       },
       {
         heading: "Reel e contenuti verticali",
         paragraphs: [
-          "Instagram, TikTok e le storie chiedono un altro linguaggio: formato verticale, ritmo più rapido, i primi secondi decisivi. Da una stessa giornata di riprese posso ricavare una serie di clip da pubblicare nel corso della stagione, così i tuoi canali restano vivi senza nuovi shooting.",
+          "Instagram, TikTok e le storie chiedono un altro linguaggio: formato verticale, ritmo più rapido, i primi secondi decisivi. Da una stessa giornata di riprese si può ricavare una serie di clip da pubblicare nel corso della stagione, così i tuoi canali restano vivi senza nuovi shooting.",
         ],
       },
       {
@@ -303,11 +303,11 @@ export const servicePages: ServicePageContent[] = [
     faqs: [
       {
         question: "Quanto costa un video per una struttura ricettiva?",
-        answer: "Lo definisco caso per caso, in base al lavoro da fare: giornate di ripresa, uso del drone, numero di formati e reel, eventuale trasferta. Prima di iniziare ricevi un preventivo dettagliato. Se servono anche le fotografie, facciamo un preventivo unico.",
+        answer: "Si definisce caso per caso, in base al lavoro da fare: giornate di ripresa, uso del drone, numero di formati e reel, eventuale trasferta. Prima di iniziare ricevi un preventivo dettagliato. Se servono anche le fotografie, il preventivo è unico.",
       },
       {
-        question: "Fai riprese con il drone?",
-        answer: "Sì. Le riprese aeree mostrano la posizione della struttura e il paesaggio intorno, e si usano nel video della homepage, nei reel e come fotografie dall'alto. Ogni volo si pianifica in anticipo: vicino ad aeroporti o in alcune aree protette il volo può essere limitato, e lo verifico prima delle riprese.",
+        question: "ORMA realizza riprese con il drone?",
+        answer: "Sì. Le riprese aeree mostrano la posizione della struttura e il paesaggio intorno, e si usano nel video della homepage, nei reel e come fotografie dall'alto. Ogni volo si pianifica in anticipo: vicino ad aeroporti o in alcune aree protette il volo può essere limitato, e la verifica si fa prima delle riprese.",
       },
       {
         question: "Quanto deve durare il video della homepage?",
@@ -315,11 +315,11 @@ export const servicePages: ServicePageContent[] = [
       },
       {
         question: "Un video in homepage rallenta il sito?",
-        answer: "Non se è preparato bene. Lo comprimo per il web, creo una versione più leggera per smartphone e aggiungo un'immagine di anteprima che compare subito. Così la pagina resta veloce.",
+        answer: "Non se è preparato bene. Va compresso per il web, con una versione più leggera per smartphone e un'immagine di anteprima che compare subito. Così la pagina resta veloce.",
       },
       {
         question: "Posso usare i video anche sui social?",
-        answer: "Sì. Durante le riprese penso già ai formati verticali, così dallo stesso materiale nascono anche reel e storie.",
+        answer: "Sì. Le riprese tengono già conto dei formati verticali, così dallo stesso materiale nascono anche reel e storie.",
       },
       {
         question: "Conviene fare foto e video insieme?",
@@ -341,7 +341,7 @@ export const servicePages: ServicePageContent[] = [
     lead: "Ottimizzazione tecnica, ricerca locale e contenuti utili, perché la tua struttura compaia quando un ospite cerca su Google, su Maps o chiede consiglio a ChatGPT, Gemini o Perplexity.",
     statement:
       "Gli ospiti non cercano un nome: cercano un luogo, un'esperienza, una risposta. La SEO serve a far coincidere quella risposta con la tua struttura.",
-    note: "Nessuno può garantire una posizione su Google o una citazione da parte di un'AI. Posso garantire un lavoro fatto bene, misurabile e trasparente.",
+    note: "Nessuno può garantire una posizione su Google o una citazione da parte di un'AI. ORMA garantisce un lavoro fatto bene, misurabile e trasparente.",
     heroImage: photos.sardinia.background,
     inlineImages: [
       // Foto orizzontale a 836 px: a tutta larghezza sarebbe sgranata.
@@ -353,7 +353,7 @@ export const servicePages: ServicePageContent[] = [
         heading: "Come cercano gli ospiti oggi",
         paragraphs: [
           "Una parte cerca su Google e su Maps: «agriturismo vicino a Orosei», «B&B centro storico Alghero». Un'altra parte, sempre più ampia, fa la stessa domanda a un assistente AI e riceve una risposta già pronta, con pochi nomi consigliati.",
-          "In entrambi i casi vince chi ha informazioni chiare, coerenti e facili da verificare. È su questo che lavoro.",
+          "In entrambi i casi vince chi ha informazioni chiare, coerenti e facili da verificare. È su questo che si concentra il lavoro di ORMA.",
         ],
       },
       {
@@ -386,7 +386,7 @@ export const servicePages: ServicePageContent[] = [
       {
         heading: "Misurare, con trasparenza",
         paragraphs: [
-          "Search Console, analisi del traffico e, soprattutto, le richieste dirette che arrivano dal sito. Ricevi report chiari, senza gergo, con quello che è cambiato e quello che faremo dopo.",
+          "Search Console, analisi del traffico e, soprattutto, le richieste dirette che arrivano dal sito. Ricevi report chiari, senza gergo, con quello che è cambiato e i prossimi passi.",
         ],
       },
     ],
@@ -406,7 +406,7 @@ export const servicePages: ServicePageContent[] = [
     faqs: [
       {
         question: "Quanto costa la SEO per una struttura ricettiva?",
-        answer: "La SEO di base è inclusa in ogni landing page e sito multipagina. Un percorso SEO e GEO dedicato è un pacchetto a sé: lo definisco in base al punto di partenza del sito e agli obiettivi, con un preventivo su misura.",
+        answer: "La SEO di base è inclusa in ogni landing page e sito multipagina. Un percorso SEO e GEO dedicato è un pacchetto a sé: si definisce in base al punto di partenza del sito e agli obiettivi, con un preventivo su misura.",
       },
       {
         question: "Cos'è la GEO?",
@@ -421,8 +421,8 @@ export const servicePages: ServicePageContent[] = [
         answer: "Sì. La scheda è ciò che compare su Maps e nei risultati locali, spesso prima del sito. Sito e scheda lavorano insieme e devono raccontare le stesse informazioni.",
       },
       {
-        question: "Puoi garantirmi la prima posizione su Google?",
-        answer: "No, e diffiderei di chi lo promette. Posso garantire un lavoro tecnico curato, contenuti utili e report trasparenti, che sono ciò che dà a un sito le basi per farsi trovare.",
+        question: "È possibile garantire la prima posizione su Google?",
+        answer: "No, ed è bene diffidare di chi lo promette. ORMA garantisce un lavoro tecnico curato, contenuti utili e report trasparenti, che sono ciò che dà a un sito le basi per farsi trovare.",
       },
     ],
     ctaLabel: "Parliamo di crescita",

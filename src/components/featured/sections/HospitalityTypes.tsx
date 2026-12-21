@@ -19,7 +19,7 @@ export function HospitalityTypes() {
       <div className="shell">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-7">
-            <SectionLabel sectionNumber="07">Per chi lavoro</SectionLabel>
+            <SectionLabel sectionNumber="07">Per chi</SectionLabel>
             <h2 id="strutture-title" className="mt-10 font-serif text-h1">
               Strutture diverse, <em className="serif-italic text-clay">la stessa cura.</em>
             </h2>

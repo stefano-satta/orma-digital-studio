@@ -66,7 +66,7 @@ export function validateContactForm(values: ContactFormValues): ContactFormError
   if (!values.location.trim()) errors.location = "Indica dove si trova la struttura.";
   if (!values.propertyType) errors.propertyType = "Seleziona la tipologia di struttura.";
   if (values.services.length === 0) errors.services = "Seleziona almeno un servizio di interesse.";
-  if (values.message.trim().length < MIN_MESSAGE_LENGTH) errors.message = `Raccontami qualcosa in più (almeno ${MIN_MESSAGE_LENGTH} caratteri).`;
+  if (values.message.trim().length < MIN_MESSAGE_LENGTH) errors.message = `Aggiungi qualche dettaglio in più (almeno ${MIN_MESSAGE_LENGTH} caratteri).`;
   if (!values.privacyAccepted) errors.privacyAccepted = "Per inviare la richiesta è necessario confermare di aver letto l'informativa privacy.";
   return errors;
 }

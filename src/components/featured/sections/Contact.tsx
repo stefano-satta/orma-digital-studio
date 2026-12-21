@@ -12,7 +12,7 @@ export function Contact() {
             Parliamo del <em className="serif-italic text-sand">tuo progetto.</em>
           </h2>
           <p className="mt-6 max-w-sm text-paper/75 leading-relaxed">
-            Compila il modulo o scrivimi direttamente. La prima conversazione è gratuita e senza impegno.
+            Compila il modulo o scrivi direttamente via email. La prima conversazione è gratuita e senza impegno.
           </p>
           <ContactDetails />
         </div>

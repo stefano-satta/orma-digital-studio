@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-ORMA is the site of an independent creative studio (one professional, Sardinia) that makes websites, photography and video for independent hospitality: B&B, boutique hotels, agriturismi, villas. Brand, palette, typography, motion and photo art direction are in `BRAND.md`; read it before touching UI or copy.
+ORMA is the site of an independent creative studio (one professional, Sardinia) that makes websites, photography and video for independent hospitality: B&B, hotels, agriturismi, holiday homes. Brand, palette, typography, motion and photo art direction are in `BRAND.md`; read it before touching UI or copy.
 
 Stack: Next.js 16 (App Router, `cacheComponents: true`, `partialPrefetching`), React 19, TypeScript strict, Tailwind CSS 4 (configured in `globals.css` via `@theme`/`@utility`, no tailwind config file), Motion (`motion/react`), Lucide icons. Not a git repository.
 
@@ -36,8 +36,8 @@ There are no tests. Verify changes with `npm run build` and the browser preview 
 
 ## Conventions
 
-- Copy in Italian, **first person singular** (never agency "we"), with a direct and human tone. No promises of results, no empty superlatives, no invented clients, testimonials or stats.
-- **Prices** (VAT excluded) are decided by the owner and defined once in `src/content/pricing.ts`: landing page up to 700 €, multipage site from 1.000 €, base SEO included in both. Photography, video and dedicated SEO/GEO work are always "Su preventivo" (`ON_QUOTE_LABEL`), never a number. `servicePrices` feeds the "Quanto costa" section of each service page (`pricing` in `servicePages.ts`), the package labels in home and the `Offer.priceSpecification` JSON-LD. `priceBands` are only the budget options the client picks in the contact form (`BUDGET_RANGES`). Never publish a new price without asking. The cost answers in the FAQs (`faq.ts`, `servicePages.ts`) are plain text: update them by hand when a band changes. Portfolio items are clearly labelled concepts until real projects exist.
+- Copy in Italian, **impersonal or third person** ("ORMA realizza…", "si definisce insieme…"; never "io", never agency "we"; the only exception is the "Parliamo del tuo…" CTAs), addressing the reader as "tu", with a direct and human tone. Say "hotel", not "boutique hotel". No promises of results, no empty superlatives, no invented clients, testimonials or stats.
+- **Prices** (VAT excluded) are decided by the owner and defined once in `src/content/pricing.ts`: landing page up to 700 €, multipage site from 900 €, base SEO included in both. Photography, video and dedicated SEO/GEO work are always "Su preventivo" (`ON_QUOTE_LABEL`), never a number. `servicePrices` feeds the "Quanto costa" section of each service page (`pricing` in `servicePages.ts`), the package labels in home and the `Offer.priceSpecification` JSON-LD. `priceBands` are only the budget options the client picks in the contact form (`BUDGET_RANGES`). Never publish a new price without asking. The cost answers in the FAQs (`faq.ts`, `servicePages.ts`) are plain text: update them by hand when a band changes. Portfolio items are clearly labelled concepts until real projects exist.
 - Internal links (hash anchors included) use `next/link`. Plain `<a>` only for `mailto:`/`tel:` and the skip link; external URLs go through `components/common/ExternalLink.tsx`.
 - Folder roles: `src/hooks`, `src/models`, `src/lib`, `components/common` (shared UI), `components/featured` (page sections).
 - Images: local files in `public/images` with descriptive kebab-case Italian names, preferably AVIF; every image has an Italian `alt`. Only portfolio concept photos still come from Unsplash (`remotePatterns` in `next.config.ts`). The hero uses a static JPEG import, because Turbopack can't build a blur placeholder from AVIF. Uncompressed originals are kept in `assets-originali/`, outside `public`.

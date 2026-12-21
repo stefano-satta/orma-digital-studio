@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 /** Data dell'ultima revisione del testo: aggiornarla a ogni modifica. */
-const LAST_UPDATED = "25 novembre 2026";
+const LAST_UPDATED = "21 dicembre 2026";
 
 /**
  * Informativa ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 (GDPR).
@@ -30,37 +30,37 @@ export default function PrivacyPage() {
         <h1 className="mt-6 font-serif text-h1">Privacy policy</h1>
         <div className="mt-12 space-y-6 leading-relaxed text-ink-soft [&_h2]:mt-12 [&_h2]:font-serif [&_h2]:text-3xl [&_h2]:text-ink [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-5">
           <p>
-            Questa informativa spiega quali dati personali raccolgo tramite questo sito, perché li uso e quali diritti hai,
+            Questa informativa spiega quali dati personali vengono raccolti tramite questo sito, perché vengono usati e quali diritti hai,
             ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).
           </p>
 
           <h2>Titolare del trattamento</h2>
           <p>
-            {ownerDetails}. Per qualsiasi domanda sui tuoi dati puoi scrivermi a{" "}
+            {ownerDetails}. Per qualsiasi domanda sui tuoi dati puoi scrivere a{" "}
             <a className="underline underline-offset-4" href={`mailto:${contact.email}`}>{contact.email}</a>.
           </p>
 
-          <h2>Quali dati raccolgo</h2>
+          <h2>Quali dati vengono raccolti</h2>
           <ul>
             <li>
               <strong className="text-ink">Dati del modulo contatti</strong>: nome, email, nome e località della struttura,
               tipologia, servizi di interesse, budget indicativo (facoltativo) e il testo del messaggio.
             </li>
             <li>
-              <strong className="text-ink">Email che mi scrivi direttamente</strong>: indirizzo email e quello che decidi di
-              raccontarmi.
+              <strong className="text-ink">Email inviate direttamente</strong>: indirizzo email e quello che decidi di
+              raccontare.
             </li>
             <li>
               <strong className="text-ink">Dati tecnici di navigazione</strong>: come ogni sito, il server registra in modo
               automatico alcuni dati tecnici (indirizzo IP, data e ora, pagina richiesta, browser) nei log di accesso.
             </li>
           </ul>
-          <p>Nel modulo ti chiedo di non inserire dati particolari (salute, opinioni, ecc.): non servono per un preventivo.</p>
+          <p>Nel modulo è meglio non inserire dati particolari (salute, opinioni, ecc.): non servono per un preventivo.</p>
 
-          <h2>Perché li uso e su quale base</h2>
+          <h2>Perché vengono usati e su quale base</h2>
           <ul>
             <li>
-              Rispondere alla tua richiesta e, se lo desideri, prepararti un preventivo: è un trattamento necessario per
+              Rispondere alla tua richiesta e, se lo desideri, preparare un preventivo: è un trattamento necessario per
               misure precontrattuali richieste da te (art. 6.1.b GDPR).
             </li>
             <li>
@@ -73,14 +73,14 @@ export default function PrivacyPage() {
             </li>
           </ul>
           <p>
-            I campi obbligatori del modulo servono per capire la richiesta: senza, non posso risponderti. Non uso i tuoi
-            dati per newsletter o marketing, non li vendo e non li cedo a terzi, e non prendo decisioni automatizzate né
-            faccio profilazione.
+            I campi obbligatori del modulo servono per capire la richiesta: senza, non è possibile risponderti. I tuoi
+            dati non vengono usati per newsletter o marketing, non vengono venduti né ceduti a terzi, e non sono oggetto
+            di decisioni automatizzate né di profilazione.
           </p>
 
-          <h2>Chi tratta i dati per mio conto</h2>
+          <h2>Chi tratta i dati per conto del titolare</h2>
           <p>
-            Uso alcuni fornitori che agiscono come responsabili del trattamento (art. 28 GDPR), solo per i servizi indicati:
+            Il titolare si avvale di alcuni fornitori che agiscono come responsabili del trattamento (art. 28 GDPR), solo per i servizi indicati:
           </p>
           <ul>
             <li>
@@ -97,10 +97,10 @@ export default function PrivacyPage() {
             Privacy Framework UE-USA (artt. 45 e 46 GDPR).
           </p>
 
-          <h2>Per quanto tempo li conservo</h2>
+          <h2>Per quanto tempo vengono conservati</h2>
           <ul>
             <li>
-              Richieste dal modulo e email che non diventano un incarico: 12 mesi dall&apos;ultimo contatto, poi le cancello.
+              Richieste dal modulo e email che non diventano un incarico: 12 mesi dall&apos;ultimo contatto, poi vengono cancellate.
             </li>
             <li>
               Se nasce un incarico: per la durata del rapporto e, per i documenti fiscali e contabili, per i 10 anni
@@ -121,8 +121,8 @@ export default function PrivacyPage() {
             In qualsiasi momento puoi chiedere l&apos;accesso ai tuoi dati, la rettifica, la cancellazione, la limitazione
             del trattamento, la portabilità e opporti al trattamento basato sul legittimo interesse (artt. 15–22 GDPR).
             Basta scrivere a{" "}
-            <a className="underline underline-offset-4" href={`mailto:${contact.email}`}>{contact.email}</a>: rispondo
-            entro un mese.
+            <a className="underline underline-offset-4" href={`mailto:${contact.email}`}>{contact.email}</a>: la
+            risposta arriva entro un mese.
           </p>
           <p>
             Se ritieni che il trattamento non sia corretto, puoi proporre reclamo al{" "}
@@ -134,7 +134,7 @@ export default function PrivacyPage() {
 
           <h2>Modifiche</h2>
           <p>
-            Se cambia qualcosa nel modo in cui tratto i dati, aggiorno questa pagina. Ultimo aggiornamento: {LAST_UPDATED}.
+            Se cambia qualcosa nel modo in cui i dati vengono trattati, questa pagina viene aggiornata. Ultimo aggiornamento: {LAST_UPDATED}.
           </p>
         </div>
       </div>

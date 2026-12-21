@@ -103,8 +103,8 @@ export function Hero() {
           </p>
 
           <motion.p {...fadeUpWithDelay(0.85)} className="mt-8 max-w-lg text-lead text-paper/90">
-            ORMA è uno studio creativo indipendente. Progetto siti web, fotografie e video per B&amp;B, boutique hotel,
-            agriturismi e dimore in Sardegna che hanno qualcosa di speciale da raccontare.
+            ORMA è uno studio creativo indipendente. Progettazione di siti web, landing page, fotografie e video per
+            B&amp;B, hotel, agriturismi e case vacanza in Sardegna che hanno qualcosa di speciale da raccontare.
           </motion.p>
 
           <motion.div {...fadeUpWithDelay(1)} className="mt-10 flex flex-wrap items-center gap-3">

@@ -8,8 +8,8 @@ import { ImageReveal, Reveal } from "@/components/common/motion/primitives";
 const studioFacts = [
   { label: "Base", value: site.region },
   { label: "Esperienza", value: `Sviluppatore web dal ${site.owner.since}` },
-  { label: "Lavoro con", value: "B&B, agriturismi, ville e case vacanza" },
-  { label: "Faccio", value: "Design, sviluppo, fotografia" },
+  { label: "Per chi", value: "B&B, agriturismi, ville e case vacanza" },
+  { label: "Attività", value: "Design, sviluppo, fotografia" },
 ];
 
 const studioValues = [
@@ -80,13 +80,13 @@ export function About() {
           <Reveal delay={0.1}>
             <div className="mt-10 space-y-5 text-lead text-ink-soft">
               <p>
-                Sono {owner.firstName} e lavoro come sviluppatore web dal {owner.since}. ORMA è il mio nuovo progetto,
-                dedicato alle strutture ricettive in Sardegna.
+                Dietro ORMA c&apos;è {owner.name}, sviluppatore web dal {owner.since}. Lo studio è il suo nuovo
+                progetto, dedicato alle strutture ricettive in Sardegna.
               </p>
               <p>
-                Ho fondato ORMA per unire le cose che so fare meglio, design, tecnologia e immagine, al servizio di chi fa
-                ospitalità con passione. Mi piace entrare nelle strutture, ascoltare chi le gestisce e capire cosa le
-                rende diverse. Poi trasformare tutto questo in un sito che funziona davvero.
+                ORMA nasce per unire design, tecnologia e immagine al servizio di chi fa ospitalità con passione. Il
+                lavoro comincia entrando nelle strutture, ascoltando chi le gestisce e capendo cosa le rende diverse.
+                Poi tutto questo diventa un sito che funziona davvero.
               </p>
             </div>
           </Reveal>
@@ -101,7 +101,7 @@ export function About() {
           </dl>
 
           <div className="mt-10 flex flex-wrap gap-3">
-            <ArrowLink href="#contatti">Scrivimi</ArrowLink>
+            <ArrowLink href="#contatti">Scrivi a ORMA</ArrowLink>
             {site.social.linkedin && (
               <ArrowLink href={site.social.linkedin} variant="outline" external>
                 LinkedIn

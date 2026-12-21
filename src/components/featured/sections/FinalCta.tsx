@@ -32,11 +32,11 @@ export function FinalCta() {
         </div>
         <Reveal delay={0.2} className="md:col-span-5">
           <p className="text-lead text-paper/85">
-            Ogni progetto inizia da una conversazione. Raccontami la tua struttura, le tue idee e ciò che vorresti
+            Ogni progetto inizia da una conversazione. Racconta la tua struttura, le tue idee e ciò che vorresti
             migliorare.
           </p>
           <ArrowLink href="#contatti" variant="light" className="mt-10">
-            Raccontami il tuo progetto
+            Racconta il tuo progetto
           </ArrowLink>
         </Reveal>
       </div>

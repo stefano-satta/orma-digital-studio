@@ -7,7 +7,7 @@ export function SubmissionSuccess({ id }: { id: string }) {
       <Check className="size-10 text-sand" strokeWidth={1.3} aria-hidden="true" />
       <p className="mt-6 font-serif text-h3">Grazie, la tua richiesta è arrivata.</p>
       <p className="mt-4 max-w-md text-paper/75">
-        Ti risponderò personalmente via email. Nel frattempo, se preferisci, puoi scrivermi anche su WhatsApp.
+        Riceverai una risposta personale via email. Nel frattempo, se preferisci, puoi scrivere anche su WhatsApp.
       </p>
     </div>
   );

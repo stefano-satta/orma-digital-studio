@@ -81,7 +81,7 @@ export function Portfolio() {
           </div>
           <Reveal className="md:col-span-4 md:col-start-9 md:self-end">
             <p className="text-ink-soft leading-relaxed">
-              ORMA è uno studio giovane. Invece di mostrare lavori che non esistono, presento tre{" "}
+              Uno studio giovane. Invece di mostrare lavori che non esistono, ORMA presenta tre{" "}
               <strong className="font-medium text-ink">concept progettuali</strong>: strutture immaginarie sviluppate con
               lo stesso metodo di un progetto reale. I primi casi studio con i clienti troveranno posto qui.
             </p>

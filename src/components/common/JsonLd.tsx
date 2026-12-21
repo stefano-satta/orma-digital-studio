@@ -97,7 +97,7 @@ export function homeGraph(): JsonObject {
               areaServed: { "@type": "AdministrativeArea", name: "Sardegna" },
               audience: {
                 "@type": "BusinessAudience",
-                audienceType: "B&B, boutique hotel, agriturismi, ville, case vacanza e strutture ricettive indipendenti",
+                audienceType: "B&B, hotel, agriturismi, ville, case vacanza e strutture ricettive indipendenti",
               },
             },
           })),

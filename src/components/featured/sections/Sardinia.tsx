@@ -39,7 +39,7 @@ export function Sardinia() {
               feste che cambiano da un paese all&apos;altro.
             </p>
             <p className="mt-6 text-ink-soft leading-relaxed">
-              Ogni zona ha una luce e un carattere diversi, e chi ospita qui ne è parte. Lavoro con strutture in tutta
+              Ogni zona ha una luce e un carattere diversi, e chi ospita qui ne è parte. ORMA lavora con strutture in tutta
               l&apos;isola, dalla costa ai borghi dell&apos;interno, raccontando ciò che sta intorno alla camera: i
               paesaggi, i sapori, le persone, le cose da fare. E quando un progetto lo richiede, anche oltre il mare.
             </p>

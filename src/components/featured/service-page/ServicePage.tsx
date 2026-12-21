@@ -47,7 +47,7 @@ export function ServicePage({ servicePage }: { servicePage: ServicePageContent }
             <p className="font-serif text-h3">{servicePage.statement}</p>
           </Reveal>
           <Reveal delay={0.1} className="md:col-span-4 md:col-start-9 md:self-end">
-            <p className="eyebrow text-ink-soft">Per chi lavoro</p>
+            <p className="eyebrow text-ink-soft">Per chi</p>
             <p className="mt-4 leading-relaxed text-ink-soft">
               {hospitalityTypes.map((hospitalityType) => hospitalityType.name).join(", ")}: strutture indipendenti in
               Sardegna e in tutta Italia.
@@ -212,7 +212,7 @@ export function ServicePage({ servicePage }: { servicePage: ServicePageContent }
       <section aria-labelledby="cta-servizio-title" className="grain section-y bg-forest-deep text-paper">
         <div className="shell grid gap-10 md:grid-cols-12">
           <h2 id="cta-servizio-title" className="font-serif text-h1 md:col-span-7">
-            Raccontami la tua <em className="serif-italic text-sand">struttura.</em>
+            Racconta la tua <em className="serif-italic text-sand">struttura.</em>
           </h2>
           <Reveal className="md:col-span-4 md:col-start-9 md:self-end">
             <p className="text-lead text-paper/85">

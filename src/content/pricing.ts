@@ -22,7 +22,7 @@ export const priceBands = {
 /** Prezzi pubblicati dei servizi, decisi dal titolare. */
 export const servicePrices = {
   landingPage: { label: "Fino a 700 €", maxPrice: 700 },
-  multipageSite: { label: "Da 900 €", minPrice: 1000 },
+  multipageSite: { label: "Da 900 €", minPrice: 900 },
   /** SEO di base: compresa in landing page e sito multipagina. */
   baseSeoIncluded: { label: "Inclusa nel sito" },
 } as const satisfies Record<string, PriceBand>;

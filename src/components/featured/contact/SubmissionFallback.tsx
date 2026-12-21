@@ -23,7 +23,7 @@ export function SubmissionFallback({ id, reason, mailtoHref, className }: Submis
       <p className="font-medium">{TITLES[reason]}</p>
       <p className="mt-2 text-paper/75">
         Nessun dato è stato inviato. Puoi spedire la stessa richiesta con il tuo programma di posta
-        {site.contact.whatsapp ? " oppure scrivermi su WhatsApp." : "."}
+        {site.contact.whatsapp ? " oppure scrivere su WhatsApp." : "."}
       </p>
       <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
         <a href={mailtoHref} className="link-draw py-1 font-medium">Apri l&apos;email già compilata →</a>

@@ -59,13 +59,13 @@ export const processSteps = [
     number: "01",
     englishName: "Discovery",
     italianName: "Ascolto",
-    body: "Una conversazione, meglio se sul posto. Conosco la struttura, la tua storia e gli ospiti che vorresti accogliere.",
+    body: "Una conversazione, meglio se sul posto. Per conoscere la struttura, la tua storia e gli ospiti che vorresti accogliere.",
   },
   {
     number: "02",
     englishName: "Strategy",
     italianName: "Direzione",
-    body: "Definiamo obiettivi, contenuti, priorità e ciò che rende la tua struttura diversa dalle altre.",
+    body: "Si definiscono obiettivi, contenuti, priorità e ciò che rende la tua struttura diversa dalle altre.",
   },
   {
     number: "03",
@@ -77,7 +77,7 @@ export const processSteps = [
     number: "04",
     englishName: "Development",
     italianName: "Costruzione",
-    body: "Sviluppo il sito con tecnologie moderne: veloce, accessibile e facile da aggiornare.",
+    body: "Sviluppo del sito con tecnologie moderne: veloce, accessibile e facile da aggiornare.",
   },
   {
     number: "05",

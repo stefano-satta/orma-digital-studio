@@ -8,7 +8,7 @@ Un'orma è il segno che resta dopo un passaggio: un ricordo, un'atmosfera, una t
 - **Posizionamento**: studio creativo indipendente che aiuta l'ospitalità indipendente a trasformare identità, spazi ed esperienze in esperienze digitali riconoscibili.
 - **Payoff**: *Il segno che resta.*
 - **Descriptor**: Digital & Visual Studio · Hospitality
-- **Tono**: diretto, umano, preciso. Prima persona singolare (uno studio guidato da un professionista, mai "noi" da agenzia). Nessuna promessa di risultati, nessun superlativo vuoto.
+- **Tono**: diretto, umano, preciso. Forma impersonale o terza persona ("ORMA realizza…", "si definisce insieme…"): mai "io" e mai "noi" da agenzia. Al lettore si dà del tu; restano gli inviti "Parliamo del tuo progetto". Nessuna promessa di risultati, nessun superlativo vuoto.
 
 ### Brand story (versione breve)
 Una terrazza nell'ora in cui la luce cambia colore. Il profumo della colazione in un cortile di pietra. Chi fa ospitalità lo sa: non si offre soltanto una camera, si offre il ricordo di un luogo. Quel ricordo inizia molto prima del check-in, su uno schermo. ORMA nasce per dare forma a quel momento.

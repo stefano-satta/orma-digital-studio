@@ -35,7 +35,7 @@ export const site = {
   region: "Sardegna, Italia",
 
   description:
-    "ORMA è uno studio creativo indipendente che realizza siti web, fotografia e video per B&B, boutique hotel, agriturismi, ville e strutture ricettive in Sardegna.",
+    "ORMA è uno studio creativo indipendente. Progettazione di siti web, landing page, fotografie e video per B&B, hotel, agriturismi e case vacanza in Sardegna.",
 
   owner: {
     name: "Stefano Satta",

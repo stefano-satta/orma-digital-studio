@@ -71,10 +71,10 @@ export function Faq() {
           <div className="md:sticky md:top-32">
             <SectionLabel sectionNumber="10">Domande frequenti</SectionLabel>
             <h2 id="faq-title" className="mt-10 font-serif text-h2">
-              Le domande che <em className="serif-italic text-clay">mi fanno più spesso.</em>
+              Le domande <em className="serif-italic text-clay">più frequenti.</em>
             </h2>
             <p className="mt-6 max-w-sm text-ink-soft leading-relaxed">
-              Non trovi la tua? Scrivimi: rispondo personalmente a ogni messaggio.
+              Non trovi la tua? Scrivi a ORMA: ogni messaggio riceve una risposta personale.
             </p>
           </div>
         </div>
